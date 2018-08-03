@@ -8,7 +8,7 @@ Plenty of registries exist for tracking progress already made within the applied
 
 Traditionally, educational programs could lay the groundwork for further technological advancements only by summarizing the milestones of each major, historical discovery. Understandably, educators could not go beyond that impassable boundary. No one could teach the general principles of something that is not real or not yet discovered.
 
-But other components are involved that can be tweaked. The participation and contribution capacity of each new generation relies upon three interacting, general components of education: gatherers, processors and distributors. Gathering and distributing can be improved upon, but not dramatically. We, as a world population, are operating at capacity, more or less.
+But other components are involved that can be tweaked. The participation and contribution capacity of each new generation relies upon three interacting, general components of education: gatherers, processors and distributors. Gathering and distributing can be improved upon, but not dramatically. We, as a world community, are operating at capacity, more or less.
 
 So, can we effectively improve upon the way that knowledge gets processed in our current culture? That is our intent.
 
@@ -44,9 +44,9 @@ The proposal to the world implied by this project is that we each can help to gi
 
 This proposal rests on the belief that, for brief periods of time at least, a subgroup or individual amongst the active explorers of the human population exist who realize, and are gladly able to explain, some unknown general principle before anyone else does, or can.
 
-Take the special and the general theories of relativity, for example. In 1905 (special) and in 1915 (general), not only was Albert Einstein the only person who could explain these, he was the only scientist who would not abandon them so as to lend his support, instead, to the leading, contradictory theories of the day. For decades, Einstein's contributions were resisted and bitterly received.
+Take the Special and the General Theories of Relativity, for example. In 1905 (Special) and in 1915 (General), not only was Albert Einstein the only person who could explain these, he was the only scientist who would not abandon them or lend his support, instead, to the leading, contradictory theories of the day. For decades, Einstein's contributions were resisted and bitterly received.
 
-The rest of humankind caught on only gradually. Now, Einstein's theories make up the indisputable framework for all of physics. Still, one of the more useful applications of his theories, measuring gravity waves, was not successfully attempted even until 2015 — one hundred years later.
+The rest of humankind caught on only gradually. Now, Einstein's theories make up the indisputable framework for all of physics. Still, one of the further-reaching applications of his theories, measuring gravitational waves, was not [successfully attempted](https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves) even until 2015 — one hundred years later.
 
 Many "Einsteins" exist today, whether formally or informally recognized as such — so this project assumes. Social networking enables these "Einsteins" to be identified more readily than before.
 
